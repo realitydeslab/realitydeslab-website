@@ -41,6 +41,7 @@ const inspires = [
   { title: 'Machinic Reality', href: 'https://machinic.reality.design', codename: 'Machinic Reality' },
   { title: 'Protocolized Reality', href: 'https://protocolized.reality.design', codename: 'Protocolized Reality' },
   { title: 'Neural Reality', href: 'https://neural.reality.design', codename: 'Neural Reality' },
+  { title: 'Future Reality', href: 'https://future.reality.design', codename: 'Future Reality' },
 ]
 
 const headerNavLinks = [
